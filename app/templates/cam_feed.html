@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Surveillance Feed - Sea Grid</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: url('/static/bg-cam.webp') no-repeat center center fixed;
+            background-size: cover;
+            font-family: 'JetBrains Mono', monospace;
+            color: #0ff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            height: 100vh;
+        }
+
+        .screen {
+            background: rgba(0, 0, 0, 0.85);
+            padding: 2rem;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 0 20px #0ff;
+            width: 450px;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .cam-box {
+            background-color: #111;
+            color: #0ff;
+            border: 1px solid #0ff;
+            padding: 1rem;
+            margin-bottom: 1rem;
+            border-radius: 8px;
+        }
+
+        .cam-box.offline {
+            border-color: #f00;
+            color: #f00;
+        }
+
+        .hint {
+            font-size: 0.9rem;
+            color: #aaa;
+            margin-top: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="screen">
+        <h2>📷 Den Den Surveillance Grid</h2>
+        <div class="cam-box offline">Cam_01 - Offline</div>
+        <div class="cam-box offline">Cam_02 - Static</div>
+        <div class="cam-box offline">Cam_03 - Connection Lost</div>
+        <div class="hint">No signals found. All feeds disrupted post Void Century breach.</div>
+    </div>
+
+    <script>
+        // Who knew a Mushi could log credentials? Try jwt 'kid' = 'main'
+        // X-JOY-AUTH: NIKA-NIKA-NO-MI
+    </script>
+</body>
+</html>

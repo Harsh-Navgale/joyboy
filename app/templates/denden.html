@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Den Den Mushi Comms Terminal</title>
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: url('/static/bg-denden.webp') no-repeat center center fixed;
+            background-size: cover;
+            font-family: 'VT323', monospace;
+            color: #39ff14;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            height: 100vh;
+        }
+
+        .terminal-box {
+            background: rgba(0, 0, 0, 0.85);
+            padding: 2rem;
+            border-radius: 10px;
+            width: 400px;
+            text-align: center;
+            box-shadow: 0 0 15px #39ff14;
+        }
+
+        h2 {
+            font-size: 2rem;
+        }
+
+        .input-box {
+            background-color: #111;
+            color: #39ff14;
+            border: 1px solid #39ff14;
+            padding: 0.5rem;
+            margin-top: 1rem;
+            width: 90%;
+        }
+
+        .submit-btn {
+            background-color: #39ff14;
+            color: black;
+            border: none;
+            margin-top: 1rem;
+            padding: 0.5rem 2rem;
+            border-radius: 5px;
+            cursor: not-allowed;
+            opacity: 0.3;
+        }
+
+        .error-msg {
+            margin-top: 1rem;
+            color: red;
+        }
+
+        .whisper {
+            font-size: 0.9rem;
+            margin-top: 2rem;
+            color: #aaa;
+        }
+    </style>
+</head>
+<body>
+    <div class="terminal-box">
+        <h2>🐌 Den Den Mushi Terminal</h2>
+        <input class="input-box" type="text" placeholder="Comms Code" disabled>
+        <input class="input-box" type="password" placeholder="Passphrase" disabled>
+        <button class="submit-btn">Signal Lost</button>
+        <div class="error-msg">ERROR: Voice mismatch. Communication jammed.</div>
+        <div class="whisper">"Only the Voice of All Things can hear beyond silence."</div>
+    </div>
+
+    <!-- He once spoke to the cameras... /cam-feed/ -->
+</body>
+</html>
