@@ -1,2 +1,0 @@
-DEBUG jwt_decode failed
-error: missing 'kid'
