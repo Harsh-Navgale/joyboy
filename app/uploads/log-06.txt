@@ -1,2 +1,0 @@
-INFO post /api/upload success
-TRACE /upload path=/uploads/
