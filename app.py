@@ -13,6 +13,10 @@ users = {
     "luffy@grandline.com": {
         "password": "sunacagod",
         "role": "marine"
+    },
+    "admin@example.com": {
+        "password": "admin123",
+        "role": "marine"
     }
 }
 
